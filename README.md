@@ -2,6 +2,10 @@
 collection of my projects, labs and notes from my software engineering journey.
 ___
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![Contributors](https://img.shields.io/github/contributors/USERNAME/REPOSITORY)
+![Latest Version](https://img.shields.io/github/v/release/USERNAME/REPOSITORY)
+![License](https://img.shields.io/github/license/USERNAME/REPOSITORY)
+![License](https://img.shields.io/github/license/Alex/MyPortfolio)
 ___
 About Me
 Create your feature branch
@@ -61,7 +65,6 @@ License
 About Me
 My code fllow the style guidelines I have performed a self-review
 ## Code of Conduct
-![Contributors](https://img.shields.io/github/contributors/USERNAME/REPOSITORY)
 I'm a passionate developer who loves building useful and user-friendly applications,. Ahvays leaning, always bulding.
 Please read our Code of Conduct and be respectful to others.
 C Ihave commented my code
@@ -77,5 +80,4 @@ CSS
 Git & GitMub
 Open an issue or start a discussion!
 License
-![License](https://img.shields.io/github/license/Alex/MyPortfolio)
 This project is licensed under the MIT License.
