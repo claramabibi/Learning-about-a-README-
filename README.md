@@ -1,5 +1,8 @@
 # Learning-about-a-README-
 collection of my projects, labs and notes from my software engineering journey.
+___
+
+___
 About Me
 Create your feature branch
 D Bug fix New feature 0 Documentation update 0 Other (please describe)
