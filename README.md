@@ -37,6 +37,8 @@ Open an issue or start a discussion!
 ##Contributing
 Contributing
 ## Description
+
+![My Picture](PASTE_IMAGE_URL_HERE)
 build
 passing
 license
